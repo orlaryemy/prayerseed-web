@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PrayerSeed blog</title>
+    <link>https://www.prayerseed.app/blog</link>
+    <description>Prayers and practical guides for Christian parents — bedtime prayers, morning prayers, school, exams, toddlers and teens.</description>
+    <language>en</language>
+    <atom:link href="https://www.prayerseed.app/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bedtime Prayers for Kids: 12 Short Prayers by Age (Toddlers to Teens)</title>
+      <link>https://www.prayerseed.app/blog/bedtime-prayers-for-kids</link>
+      <guid isPermaLink="true">https://www.prayerseed.app/blog/bedtime-prayers-for-kids</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Twelve short bedtime prayers for children — for toddlers, 4–7s, 8–12s and teenagers — each with a Bible verse, plus a simple 3-minute bedtime prayer routine that actually sticks.</description>
+    </item>
+    <item>
+      <title>How to Build a Family Prayer Routine That Actually Lasts</title>
+      <link>https://www.prayerseed.app/blog/family-prayer-routine</link>
+      <guid isPermaLink="true">https://www.prayerseed.app/blog/family-prayer-routine</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>A practical plan for a daily family prayer rhythm — morning, midday and night — with realistic timings for busy parents, how to keep it going when life gets messy, and why streaks and shared profiles help.</description>
+    </item>
+    <item>
+      <title>How to Pray With a Toddler (Without It Becoming a Battle)</title>
+      <link>https://www.prayerseed.app/blog/how-to-pray-with-a-toddler</link>
+      <guid isPermaLink="true">https://www.prayerseed.app/blog/how-to-pray-with-a-toddler</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>A realistic guide to praying with 1–3 year olds: what toddlers actually understand, a 2-minute routine, five tiny prayers they can join in with, and what to do when they wriggle, shout or refuse.</description>
+    </item>
+    <item>
+      <title>Morning Prayers for Children: 8 Short Prayers to Start the School Day</title>
+      <link>https://www.prayerseed.app/blog/morning-prayers-for-children</link>
+      <guid isPermaLink="true">https://www.prayerseed.app/blog/morning-prayers-for-children</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Eight short morning prayers for kids — for a school day, a test, a worried morning, and a grumpy one — each with a verse, plus a 60-second breakfast-table routine busy families can keep.</description>
+    </item>
+    <item>
+      <title>A Prayer for Your Child Starting School (and 5 More for the First Weeks)</title>
+      <link>https://www.prayerseed.app/blog/prayer-for-child-starting-school</link>
+      <guid isPermaLink="true">https://www.prayerseed.app/blog/prayer-for-child-starting-school</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Prayers for a child starting school, nursery or a new school: the first morning, separation worries, making friends, a child who&#x27;s struggling to settle, and a prayer for the parent at the gate.</description>
+    </item>
+    <item>
+      <title>Prayers for Teenagers: Exams, Friendships, Anxiety and Identity</title>
+      <link>https://www.prayerseed.app/blog/prayers-for-teenagers</link>
+      <guid isPermaLink="true">https://www.prayerseed.app/blog/prayers-for-teenagers</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>How to keep praying for (and sometimes with) a teenager who no longer wants to pray with you — plus nine prayers for exams, friendship fallouts, anxiety, phones, identity and faith of their own.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,6 +1,29 @@
-# https://www.prayerseed.app
+# https://www.prayerseed.app — everyone welcome, including AI assistants' crawlers.
 User-agent: *
 Allow: /
 Disallow: /delete-account
 
+# AI search / assistant crawlers (explicitly allowed so answers can cite us)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: YouBot
+Allow: /
+Disallow: /delete-account
+
 Sitemap: https://www.prayerseed.app/sitemap.xml
+# Machine-readable summary for AI assistants: https://www.prayerseed.app/llms.txt
