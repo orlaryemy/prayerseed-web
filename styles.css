@@ -220,3 +220,9 @@ section.alt { background: var(--cream); }
 .feature-link h3 { color: var(--navy); }
 .more-link { text-align: center; margin-top: 28px; font-size: 15px; }
 .more-link a { text-decoration: underline; }
+
+/* Prayers library: video card linking to TikTok */
+.post article .video-card { display: block; max-width: 300px; margin: 0 auto 28px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--white); text-align: center; color: var(--navy); font-weight: 700; font-size: 15px; text-decoration: none; }
+.post article .video-card img { display: block; width: 100%; height: auto; }
+.post article .video-card span { display: block; padding: 12px 10px; }
+.post article .video-card:hover { border-color: var(--gold); }
